@@ -11,7 +11,7 @@ public class Sum_Numbers_Digits {
 			count++;
 			num /= 10;
 		}
-		System.out.println(sum);
+		System.out.println("Sum:" + sum);
 		System.out.println(count);
 	}
 }
