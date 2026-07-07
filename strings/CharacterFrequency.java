@@ -1,0 +1,22 @@
+package strings;
+
+public class CharacterFrequency {
+
+	public static void main(String[] args) {
+		String s = "Automation Testing";
+		int freq[] = new int[128];
+		for (int i = 0; i < s.length(); i++) {
+			char ch = s.charAt(i);
+			if (ch != ' ') {
+				freq[ch]++;
+			}
+		}
+		for (int i = 0; i < freq.length; i++) {
+			if (freq[i] > 0) {
+				System.out.println((char) i + "->" + freq[i]);
+			}
+		}
+
+	}
+
+}
